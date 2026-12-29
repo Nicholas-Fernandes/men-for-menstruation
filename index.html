@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Men for Menstruation — A Practical Guide for Men to Understand Women's Bodies</title>
+  <meta name="description" content="A judgment-free, medically grounded guide for men to understand menstruation, hormones, women's health conditions, and how to show up as a better partner, father, friend, and colleague." />
+
+  <!-- Open Graph / LinkedIn / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nicholas-fernandes.github.io/men-for-menstruation/" />
+  <meta property="og:title" content="Men for Menstruation — Understanding Women's Bodies, Without the Stigma" />
+  <meta property="og:description" content="Interactive 4-phase cycle guide, myths vs. facts, conditions to recognize, practical support playbook, and judgment-free Q&A for men." />
+  <meta property="og:image" content="https://nicholas-fernandes.github.io/men-for-menstruation/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Men for Menstruation" />
+  <meta name="twitter:description" content="A practical, stigma-free guide for men to understand women's bodies, cycles, and health." />
+  <meta name="twitter:image" content="https://nicholas-fernandes.github.io/men-for-menstruation/assets/og-image.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Men for Menstruation home">
+        <img src="assets/logo.png" alt="Men for Menstruation logo" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">Men for Menstruation</span>
+          <span class="brand-sub">Women's Health Literacy</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#cycle">The Cycle</a>
+        <a href="#myths">Myths vs. Facts</a>
+        <a href="#conditions">Conditions</a>
+        <a href="#playbook">How to Show Up</a>
+        <a href="#qa">Ask Freely</a>
+        <a href="https://www.linkedin.com/company/men-for-menstruation" target="_blank" rel="noopener noreferrer" class="btn btn-nav">
+          Follow on LinkedIn
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Nonprofit · Founded 2021 · Safe Space to Learn
+          </div>
+          <h1>Understand women’s bodies — <span>clearly, honestly,</span> without the stigma.</h1>
+          <p class="hero-lead">
+            Half the world menstruates, yet most men were never taught how the cycle actually works.
+            This is a plain-English, medically grounded guide to periods, hormones, health conditions,
+            and how to show up for the women in your life.
+          </p>
+          <div class="hero-actions">
+            <a href="#cycle" class="btn btn-primary">Explore the 4-Phase Cycle</a>
+            <a href="#qa" class="btn btn-ghost">Questions Men Are Afraid to Ask</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Key facts at a glance">
+          <div class="hero-card-header">
+            <span class="hero-card-kicker">The Basics in 20 Seconds</span>
+            <span class="hero-card-badge">No dumb questions</span>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-item">
+              <div class="stat-value">21–35<span> days</span></div>
+              <div class="stat-label">Normal adult cycle range (28 days is just an average, not a rule).</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">2–5<span> tbsp</span></div>
+              <div class="stat-label">Typical total blood loss per period (30–80 mL) — it often looks like more.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">1 in 10</div>
+              <div class="stat-label">Women live with PCOS or endometriosis — severe pain is a signal, not "just cramps."</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">~450</div>
+              <div class="stat-label">Periods in an average lifetime — roughly 6 to 7 years of bleeding.</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive 4-Phase Cycle Explorer -->
+    <section id="cycle" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 · Biology Made Simple</span>
+          <h2>The 4 phases of the menstrual cycle</h2>
+          <p class="section-desc">
+            A period isn’t a random event once a month — it’s Day 1 of a continuous hormonal rhythm that affects
+            energy, sleep, mood, pain sensitivity, and metabolism. Drag the day slider or pick a phase to see what’s happening.
+          </p>
+        </div>
+
+        <div class="cycle-shell">
+          <!-- Phase selector pills -->
+          <div class="phase-tabs" role="tablist" aria-label="Menstrual cycle phases">
+            <button class="phase-tab active" role="tab" aria-selected="true" data-phase="menstrual">
+              <span class="phase-swatch swatch-menstrual"></span>
+              <span>
+                <strong>1. Menstrual</strong>
+                <small>Days 1–5</small>
+              </span>
+            </button>
+            <button class="phase-tab" role="tab" aria-selected="false" data-phase="follicular">
+              <span class="phase-swatch swatch-follicular"></span>
+              <span>
+                <strong>2. Follicular</strong>
+                <small>Days 6–13</small>
+              </span>
+            </button>
+            <button class="phase-tab" role="tab" aria-selected="false" data-phase="ovulation">
+              <span class="phase-swatch swatch-ovulation"></span>
+              <span>
+                <strong>3. Ovulation</strong>
+                <small>Days 14–16</small>
+              </span>
+            </button>
+            <button class="phase-tab" role="tab" aria-selected="false" data-phase="luteal">
+              <span class="phase-swatch swatch-luteal"></span>
+              <span>
+                <strong>4. Luteal</strong>
+                <small>Days 17–28</small>
+              </span>
+            </button>
+          </div>
+
+          <!-- Interactive Day Slider + Hormone Curve -->
+          <div class="cycle-timeline">
+            <div class="timeline-top">
+              <div class="day-readout">
+                <span class="day-pill" id="dayBadge">Day 2 of 28</span>
+                <span class="phase-pill" id="phaseNamePill">Menstrual Phase</span>
+              </div>
+              <div class="curve-legend">
+                <span><i class="legend-dot est"></i> Estrogen</span>
+                <span><i class="legend-dot pro"></i> Progesterone</span>
+              </div>
+            </div>
+
+            <div class="curve-wrap">
+              <svg id="hormoneSvg" viewBox="0 0 840 150" preserveAspectRatio="none" aria-label="Estrogen and progesterone curve across a 28-day cycle">
+                <!-- Phase background bands -->
+                <rect x="0" y="0" width="150" height="150" fill="rgba(181, 50, 71, 0.08)" />
+                <rect x="150" y="0" width="240" height="150" fill="rgba(217, 117, 108, 0.07)" />
+                <rect x="390" y="0" width="90" height="150" fill="rgba(227, 178, 111, 0.12)" />
+                <rect x="480" y="0" width="360" height="150" fill="rgba(91, 140, 133, 0.09)" />
+
+                <!-- Horizontal guide lines -->
+                <line x1="0" y1="38" x2="840" y2="38" stroke="rgba(22,32,50,0.08)" stroke-dasharray="4 4" />
+                <line x1="0" y1="78" x2="840" y2="78" stroke="rgba(22,32,50,0.08)" stroke-dasharray="4 4" />
+                <line x1="0" y1="118" x2="840" y2="118" stroke="rgba(22,32,50,0.08)" stroke-dasharray="4 4" />
+
+                <!-- Estrogen curve -->
+                <path d="M 0 124 C 60 122, 120 118, 180 100 C 260 76, 330 22, 395 22 C 440 22, 465 86, 515 88 C 580 90, 635 56, 690 62 C 755 68, 800 112, 840 124"
+                      fill="none" stroke="#B53247" stroke-width="3.5" stroke-linecap="round" />
+
+                <!-- Progesterone curve -->
+                <path d="M 0 132 C 120 132, 280 132, 415 128 C 470 124, 540 52, 640 30 C 715 18, 775 74, 840 130"
+                      fill="none" stroke="#3D7A72" stroke-width="3.5" stroke-linecap="round" />
+
+                <!-- Active day vertical marker -->
+                <line id="dayMarkerLine" x1="45" y1="0" x2="45" y2="150" stroke="#162032" stroke-width="2" stroke-dasharray="4 3" />
+                <circle id="dayMarkerDot" cx="45" cy="12" r="5.5" fill="#162032" />
+              </svg>
+
+              <input type="range" id="daySlider" min="1" max="28" value="2" aria-label="Select cycle day from 1 to 28" />
+              <div class="slider-ticks">
+                <span>Day 1</span>
+                <span>Day 7</span>
+                <span>Day 14 (Ovulation)</span>
+                <span>Day 21</span>
+                <span>Day 28</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Phase Detail Grid -->
+          <div class="phase-detail-grid" id="phaseDetail">
+            <div class="detail-card">
+              <h3>What’s happening inside</h3>
+              <p id="phaseBiology"></p>
+              <div class="hormone-meters">
+                <div class="meter">
+                  <div class="meter-row"><span>Estrogen</span><strong id="meterEstLabel"></strong></div>
+                  <div class="meter-track"><div class="meter-fill est" id="meterEst"></div></div>
+                </div>
+                <div class="meter">
+                  <div class="meter-row"><span>Progesterone</span><strong id="meterProLabel"></strong></div>
+                  <div class="meter-track"><div class="meter-fill pro" id="meterPro"></div></div>
+                </div>
+                <div class="meter">
+                  <div class="meter-row"><span>Typical Energy</span><strong id="meterEnergyLabel"></strong></div>
+                  <div class="meter-track"><div class="meter-fill energy" id="meterEnergy"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail-card">
+              <h3>What she might experience</h3>
+              <ul class="clean-list" id="phaseSymptoms"></ul>
+            </div>
+
+            <div class="detail-card highlight-card">
+              <h3>How to show up well</h3>
+              <ul class="clean-list" id="phaseSupport"></ul>
+            </div>
+          </div>
+
+          <p class="cycle-footnote">
+            <strong>Important:</strong> Every body is different. Cycle lengths vary from 21 to 35 days, and symptoms change from month to month and across life stages. Never assume someone's mood or energy is solely because of their cycle — ask, listen, and take their cue.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Myths vs. Facts -->
+    <section id="myths" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 · Unlearning Misinformation</span>
+          <h2>Common myths vs. medical reality</h2>
+          <p class="section-desc">
+            Most men absorb period myths from locker rooms, jokes, or silence. Here are six of the biggest ones — cleared up directly.
+          </p>
+        </div>
+
+        <div class="myths-grid">
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“Women can hold in period blood like urine.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Menstrual flow comes through the cervix and vagina, which do not have a voluntary sphincter muscle like the bladder. It flows continuously on its own — which is why timely access to pads, tampons, cups, or restrooms matters.</p>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“Debilitating period pain is just normal cramps.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Mild cramping is common, but pain that causes vomiting, fainting, or routinely stops someone from working or attending class is <strong>not</strong> normal. It can be a sign of endometriosis, fibroids, or adenomyosis and deserves real medical care.</p>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“PMS is just an excuse to be emotional.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Late in the luteal phase, both estrogen and progesterone drop sharply — directly affecting serotonin, sleep quality, inflammation, and blood sugar. Dismissing real feelings as “just PMS” invalidates both the person and the biology.</p>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“Period blood is dirty or unhygienic.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Menstrual fluid is simply blood, uterine lining tissue, and natural mucus — the same tissue designed to nourish a pregnancy. It is not waste or toxins, and treating it with disgust creates lifelong shame.</p>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“You can’t swim, work out, or be active on a period.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Many women swim, run, and lift during their period (using tampons, cups, discs, or period swimwear), and light movement can even ease cramps by releasing endorphins. Everyone’s comfort level varies day by day.</p>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-tag">Myth</div>
+            <h3>“Talking about periods makes things awkward.”</h3>
+            <div class="fact-divider"></div>
+            <div class="fact-tag">Fact</div>
+            <p>Silence is what makes it awkward. Picking up pads at the store, keeping a lined trash can in your bathroom, or asking “What helps when you’re cramping?” is one of the easiest ways to build trust and respect.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Conditions Every Man Should Know -->
+    <section id="conditions" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 · Beyond the Basics</span>
+          <h2>Women’s health conditions every man should recognize</h2>
+          <p class="section-desc">
+            Women’s reproductive health has historically been under-researched and under-diagnosed. Knowing these conditions helps you spot red flags and advocate for the people you care about.
+          </p>
+        </div>
+
+        <div class="conditions-grid">
+          <article class="condition-card">
+            <div class="condition-top">
+              <h3>PCOS</h3>
+              <span class="condition-badge">~1 in 10 women</span>
+            </div>
+            <p class="condition-sub">Polycystic Ovary Syndrome</p>
+            <p>A common hormonal and metabolic condition where the ovaries produce higher levels of androgens, often disrupting ovulation.</p>
+            <div class="condition-signs">
+              <strong>Common signs:</strong> Irregular or missed periods, fatigue, weight changes, acne, insulin resistance, or fertility challenges.
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="condition-top">
+              <h3>Endometriosis</h3>
+              <span class="condition-badge">Avg. 7–10 yr diagnosis</span>
+            </div>
+            <p class="condition-sub">Tissue similar to uterine lining grows outside the uterus</p>
+            <p>Causes chronic inflammation and severe pain — yet patients are frequently told their pain is “just bad periods.”</p>
+            <div class="condition-signs">
+              <strong>Common signs:</strong> Severe pelvic pain, pain during sex or bowel movements, heavy bleeding, and deep exhaustion.
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="condition-top">
+              <h3>PMDD</h3>
+              <span class="condition-badge">Severe mood condition</span>
+            </div>
+            <p class="condition-sub">Premenstrual Dysphoric Disorder</p>
+            <p>A severe, hormone-linked sensitivity in the brain’s mood receptors during the luteal phase — far more intense than typical PMS.</p>
+            <div class="condition-signs">
+              <strong>Common signs:</strong> Sudden severe depression, anxiety, irritability, or hopelessness 1–2 weeks before bleeding that lifts once the period starts.
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="condition-top">
+              <h3>Iron Deficiency</h3>
+              <span class="condition-badge">Often overlooked</span>
+            </div>
+            <p class="condition-sub">Heavy bleeding depletes ferritin &amp; iron stores</p>
+            <p>Heavy periods are one of the leading causes of iron deficiency and anemia in women, quietly draining energy and focus.</p>
+            <div class="condition-signs">
+              <strong>Common signs:</strong> Persistent fatigue, dizziness, shortness of breath, cold hands/feet, headaches, or pale skin.
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="condition-top">
+              <h3>Perimenopause</h3>
+              <span class="condition-badge">Can start in late 30s–40s</span>
+            </div>
+            <p class="condition-sub">The multi-year transition before menopause</p>
+            <p>Hormones fluctuate unpredictably for 4–8 years before periods stop completely. Many couples don’t realize what’s happening.</p>
+            <div class="condition-signs">
+              <strong>Common signs:</strong> Hot flashes, night sweats, brain fog, sleep disruption, shifting cycles, and joint aches.
+            </div>
+          </article>
+
+          <article class="condition-card condition-alert">
+            <div class="condition-top">
+              <h3>When to Encourage a Doctor Visit</h3>
+              <span class="condition-badge badge-alert">Red Flags</span>
+            </div>
+            <p class="condition-sub">Supportive advocacy matters</p>
+            <ul class="clean-list">
+              <li>Soaking through a pad or tampon every hour for 2+ hours</li>
+              <li>Passing blood clots larger than a quarter</li>
+              <li>Pain that doesn’t respond to OTC pain relievers or disrupts daily life</li>
+              <li>Sudden missed periods (not due to pregnancy) or bleeding between periods</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Practical Support Playbook -->
+    <section id="playbook" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 · Practical Allyship</span>
+          <h2>How to show up — in every role</h2>
+          <p class="section-desc">
+            Understanding biology is step one. Step two is practical, low-drama support that makes everyday life easier.
+          </p>
+        </div>
+
+        <!-- Role Tabs -->
+        <div class="role-shell">
+          <div class="role-tabs" role="tablist" aria-label="Support roles">
+            <button class="role-tab active" role="tab" aria-selected="true" data-role="partner">As a Partner</button>
+            <button class="role-tab" role="tab" aria-selected="false" data-role="father">As a Father</button>
+            <button class="role-tab" role="tab" aria-selected="false" data-role="friend">As a Friend / Brother</button>
+            <button class="role-tab" role="tab" aria-selected="false" data-role="manager">As a Manager / Colleague</button>
+          </div>
+          <div class="role-panel" id="rolePanel"></div>
+        </div>
+
+        <!-- Two-column Practical Guides: Bathroom Kit + Product Decoder -->
+        <div class="practical-grid">
+          <div class="practical-card">
+            <span class="mini-kicker">Home Essential</span>
+            <h3>The 5-minute bathroom setup every man should have</h3>
+            <p class="practical-intro">Whether you live with a partner or host female friends and family, this costs under $25 and speaks volumes.</p>
+            <ul class="checklist">
+              <li><strong>A small trash can with a lid and a liner</strong> in the bathroom. (Single biggest upgrade — period products should never be flushed.)</li>
+              <li><strong>A mixed box of unscented regular pads &amp; tampons</strong> tucked visibly under the sink.</li>
+              <li><strong>A heating pad or hot water bottle</strong> — heat relaxes uterine muscles and is one of the most effective non-drug cramp relievers.</li>
+              <li><strong>Ibuprofen or naproxen</strong> (NSAIDs directly block prostaglandins, the compounds that trigger uterine cramps).</li>
+              <li><strong>Extra dark towel &amp; cold water</strong> — cold water (never hot) removes blood stains from sheets or clothes easily.</li>
+            </ul>
+          </div>
+
+          <div class="practical-card">
+            <span class="mini-kicker">Pharmacy Decoder</span>
+            <h3>Period products in 30 seconds</h3>
+            <p class="practical-intro">If someone asks you to pick up supplies, snap a photo of their preferred box — or use this cheat sheet.</p>
+            <div class="decoder-list">
+              <div class="decoder-item">
+                <strong>Pads (with or without wings)</strong>
+                <span>Stick to the inside of underwear. “Wings” wrap around the underside to prevent leaks. Choose unscented.</span>
+              </div>
+              <div class="decoder-item">
+                <strong>Tampons (Light / Regular / Super)</strong>
+                <span>Worn internally to absorb flow. Match absorbency to flow and never leave in longer than 8 hours (reduces TSS risk).</span>
+              </div>
+              <div class="decoder-item">
+                <strong>Menstrual Cups &amp; Discs</strong>
+                <span>Reusable medical-grade silicone devices worn internally for up to 12 hours; collect rather than absorb flow.</span>
+              </div>
+              <div class="decoder-item">
+                <strong>Period Underwear</strong>
+                <span>Washable, multi-layer absorbent underwear worn alone on lighter days or as backup on heavier days.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Judgment-Free Q&A -->
+    <section id="qa" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 · Safe Space</span>
+          <h2>Questions men are afraid to ask</h2>
+          <p class="section-desc">
+            No awkwardness, no judgment. Search or filter real questions men ask when they finally have a safe place to ask them.
+          </p>
+        </div>
+
+        <div class="qa-controls">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="qaSearch" placeholder="Search questions (e.g., cramps, tampons, mood, swimming, stains)..." aria-label="Search questions" />
+          </div>
+          <div class="qa-filters" role="group" aria-label="Filter questions by category">
+            <button class="filter-chip active" data-cat="all">All</button>
+            <button class="filter-chip" data-cat="biology">Biology</button>
+            <button class="filter-chip" data-cat="products">Products</button>
+            <button class="filter-chip" data-cat="relationships">Relationships</button>
+            <button class="filter-chip" data-cat="health">Health</button>
+          </div>
+        </div>
+
+        <div class="qa-list" id="qaList"></div>
+        <p class="qa-empty" id="qaEmpty" hidden>No matching questions found. Try a different keyword or ask us on LinkedIn.</p>
+
+        <div class="ask-banner">
+          <div>
+            <h3>Still have a question you’ve never felt comfortable asking?</h3>
+            <p>Men for Menstruation was built as a judgment-free community. Follow the page or send us a message on LinkedIn — your question helps other men learn too.</p>
+          </div>
+          <a href="https://www.linkedin.com/company/men-for-menstruation" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Join on LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: About -->
+    <section id="about" class="section section-dark">
+      <div class="container about-grid">
+        <div class="about-brand">
+          <img src="assets/logo.png" alt="Men for Menstruation emblem" class="about-logo" width="84" height="84" />
+          <div>
+            <span class="eyebrow-light">About the Initiative</span>
+            <h2>Men for Menstruation</h2>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p>
+            Founded in 2021 by <strong>Nicholas Fernandes</strong>, Men for Menstruation started with a simple observation:
+            most men genuinely want to be supportive partners, fathers, friends, and leaders — they just never received
+            clear, stigma-free education about how women’s bodies work.
+          </p>
+          <p>
+            When men understand menstruation and reproductive health, period stigma shrinks, symptoms are taken seriously sooner,
+            and homes and workplaces become more humane for everyone.
+          </p>
+          <div class="about-links">
+            <a href="https://www.linkedin.com/company/men-for-menstruation" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+              LinkedIn Community
+            </a>
+            <a href="#cycle" class="btn btn-outline-light">Back to Cycle Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Men for Menstruation</strong> · Nonprofit Women’s Health Literacy Initiative · Founded 2021</p>
+      <p class="disclaimer">Educational resource only — not a substitute for professional medical advice, diagnosis, or treatment.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
